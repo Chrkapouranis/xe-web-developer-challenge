@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "install-all": "cd xe-api && npm install && cd ../xe-dashboard && npm install",
+    "migrate": "cd xe-api && npx sequelize-cli db:migrate",
+    "start-api": "cd xe-api && node src/server.js",
+    "start-front": "cd xe-dashboard && npm start"
+  }
+}
